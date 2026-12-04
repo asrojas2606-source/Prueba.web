@@ -1,0 +1,17 @@
+{
+  "name": "Habita AR — Diseña tu espacio",
+  "short_name": "Habita AR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f1",
+  "theme_color": "#101a17",
+  "description": "Visualiza muebles en tu espacio con realidad aumentada.",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
